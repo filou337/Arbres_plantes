@@ -69,8 +69,6 @@ Le fichier `arbres-plantes-par-projet.pbix` propose un **rapport interactif** co
   - Projet
   - Localisation
   - Type d’essence / type de projet
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6b57bf69-c1a5-4bd5-97c8-cff6f1700b0e" />
 
-Tu peux ajouter dans ce README une capture d’écran du dashboard, par exemple dans un dossier `images/`, puis :
 
-```markdown
-![Aperçu du dashboard Power BI](images/dashboard_apercu.png)
